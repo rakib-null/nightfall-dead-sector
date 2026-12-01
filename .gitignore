@@ -1,0 +1,9 @@
+# Compiled binaries & build artifacts
+*.exe
+*.o
+*.obj
+bin/
+obj/
+screenshots/*.bmp
+StudentID_Section.docx
+*.pdf
